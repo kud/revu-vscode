@@ -221,10 +221,10 @@
     "marketplace": "npm run build && npm run package && open https://marketplace.visualstudio.com/manage/publishers/kud"
   },
   "devDependencies": {
-    "@types/node": "^25",
+    "@types/node": "^26",
     "@types/vscode": "^1.146.0",
-    "@vscode/vsce": "3.7.1",
+    "@vscode/vsce": "4.1.1",
     "esbuild": "^0.28",
-    "typescript": "^6"
+    "typescript": "^7"
   }
 }
