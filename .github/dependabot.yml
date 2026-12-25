@@ -26,3 +26,6 @@ updates:
       major:
         patterns: ["*"]
         update-types: ["major"]
+    ignore:
+      # Must match engines.vscode, or vsce refuses to package the extension.
+      - dependency-name: "@types/vscode"
